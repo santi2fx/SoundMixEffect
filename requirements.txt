@@ -1,0 +1,8 @@
+kivy==2.2.0
+pynput==1.7.6
+SpeechRecognition==3.10.0
+opencv-python==4.9.0.80
+mediapipe==0.10.9
+pyaudio==0.2.11
+pydub==0.25.1
+simpleaudio==1.0.4
